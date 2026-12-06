@@ -1,0 +1,143 @@
+CRITICAL - 2026-12-06 20:52:55 --> ParseError: syntax error, unexpected token "return", expecting variable
+[Method: GET, Route: /]
+in APPPATH\Controllers\Drsc.php on line 9.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\drsc\\app\\Controllers\\Drsc.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Drsc')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Drsc')
+ 4 SYSTEMPATH\Router\Router.php(797): class_exists('\\App\\Controllers\\Drsc')
+ 5 SYSTEMPATH\Router\Router.php(229): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('/')
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 22:10:38 --> ErrorException: Undefined property: App\Controllers\Home::$db
+[Method: POST, Route: Home/login]
+in APPPATH\Controllers\Home.php on line 15.
+ 1 APPPATH\Controllers\Home.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$db', 'C:\\xampp\\htdocs\\drsc\\app\\Controllers\\Home.php', 15)
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 22:31:01 --> Error: Class "App\Controllers\GetModel" not found
+[Method: POST, Route: Home/login]
+in APPPATH\Controllers\Home.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 2 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 22:31:55 --> Error: Class "App\Models\Model" not found
+[Method: POST, Route: Home/login]
+in APPPATH\Models\GetModel.php on line 5.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\drsc\\app\\Models\\GetModel.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\GetModel')
+ 4 APPPATH\Controllers\Home.php(16): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\GetModel')
+ 5 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 6 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 22:34:56 --> TypeError: echoAll(): Argument #1 ($data) must be of type array|string, CodeIgniter\Database\MySQLi\Result given, called in C:\xampp\htdocs\drsc\app\Controllers\Home.php on line 17
+[Method: POST, Route: Home/login]
+in APPPATH\Common.php on line 17.
+ 1 APPPATH\Controllers\Home.php(17): echoAll(Object(CodeIgniter\Database\MySQLi\Result))
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 22:35:56 --> TypeError: echoAll(): Argument #1 ($data) must be of type array|string, null given, called in C:\xampp\htdocs\drsc\app\Models\GetModel.php on line 9
+[Method: POST, Route: Home/login]
+in APPPATH\Common.php on line 17.
+ 1 APPPATH\Models\GetModel.php(9): echoAll(null)
+ 2 APPPATH\Controllers\Home.php(16): App\Models\GetModel->login(null)
+ 3 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 22:36:48 --> TypeError: echoAll(): Argument #1 ($data) must be of type array|string, null given, called in C:\xampp\htdocs\drsc\app\Controllers\Home.php on line 15
+[Method: POST, Route: Home/login]
+in APPPATH\Common.php on line 17.
+ 1 APPPATH\Controllers\Home.php(15): echoAll(null)
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 22:37:38 --> TypeError: echoAll(): Argument #1 ($data) must be of type array|string, null given, called in C:\xampp\htdocs\drsc\app\Controllers\Home.php on line 15
+[Method: POST, Route: Home/login]
+in APPPATH\Common.php on line 17.
+ 1 APPPATH\Controllers\Home.php(15): echoAll(null)
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 22:37:41 --> TypeError: echoAll(): Argument #1 ($data) must be of type array|string, null given, called in C:\xampp\htdocs\drsc\app\Controllers\Home.php on line 15
+[Method: POST, Route: Home/login]
+in APPPATH\Common.php on line 17.
+ 1 APPPATH\Controllers\Home.php(15): echoAll(null)
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 23:04:33 --> ParseError: syntax error, unexpected token "return"
+[Method: POST, Route: Home/login]
+in APPPATH\Controllers\Home.php on line 20.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\drsc\\app\\Controllers\\Home.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 SYSTEMPATH\Router\Router.php(797): class_exists('\\App\\Controllers\\Home')
+ 5 SYSTEMPATH\Router\Router.php(229): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('Home/login')
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 23:05:38 --> ParseError: syntax error, unexpected token "return"
+[Method: POST, Route: Home/login]
+in APPPATH\Controllers\Home.php on line 20.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\drsc\\app\\Controllers\\Home.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 4 SYSTEMPATH\Router\Router.php(797): class_exists('\\App\\Controllers\\Home')
+ 5 SYSTEMPATH\Router\Router.php(229): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(854): CodeIgniter\Router\Router->handle('Home/login')
+ 7 SYSTEMPATH\CodeIgniter.php(466): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+WARNING - 2026-12-06 23:07:23 --> [DEPRECATED] password_verify(): Passing null to parameter #1 ($password) of type string is deprecated in APPPATH\Controllers\Home.php on line 17.
+ 1 APPPATH\Controllers\Home.php(17): password_verify(Object(SensitiveParameterValue), '$2y$10$V8pAqS3.X1DjI9PK3KD0aenMFNjQ764GNCtB7F/O2iY6uAvIJbPce')
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-12-06 23:07:24 --> ArgumentCountError: Too few arguments to function CodeIgniter\HTTP\RedirectResponse::to(), 0 passed in C:\xampp\htdocs\drsc\app\Controllers\Home.php on line 23 and at least 1 expected
+[Method: POST, Route: Home/login]
+in SYSTEMPATH\HTTP\RedirectResponse.php on line 33.
+ 1 APPPATH\Controllers\Home.php(23): CodeIgniter\HTTP\RedirectResponse->to()
+ 2 SYSTEMPATH\CodeIgniter.php(976): App\Controllers\Home->login()
+ 3 SYSTEMPATH\CodeIgniter.php(522): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(365): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(434): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(73): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
